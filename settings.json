@@ -1,12 +1,12 @@
 {
   "name": "Scarlet SMP PvP Bot",
   "bot-account": {
-    "username": "CrimsonHawk",
+    "username": "FrostViper",
     "password": "umerking",
     "type": "offline"
   },
   "server": {
-    "ip": "scarletsmp.info.gf",
+    "ip": "ScarletSmp.plux.gg",
     "port": 26139,
     "version": "1.21.11",
     "try-creative": false
